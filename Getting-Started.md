@@ -1,0 +1,34 @@
+Installation guide and configuration parameters
+
+## Prerequisites
+
+### Prerequisites
+
+- A self-hosted music system like Emby, Jellyfin, MPD, Plex, or any Subsonic-API compatible system (e.g., Navidrome, Airsonic).
+- A [YouTube Data API](https://developers.google.com/youtube/v3/getting-started) key.
+- [ListenBrainz scrobbling](https://listenbrainz.org/add-data/) set up
+
+### Installation
+
+#### Docker
+
+1. Download [docker-compose.yaml](https://github.com/LumePart/Explo/blob/main/docker-compose.yaml) file to your system and configure volume mappings
+2. Make a ``.env`` file in the directory defined in docker-compose and configure it ([refer to sample.env](https://github.com/LumePart/Explo/blob/main/sample.env) for options)
+3. Launch the container with `docker compose up -d`
+
+#### Binary
+
+Make sure ffmpeg and yt-dlp are installed on the system and accessible via $PATH. Alternatively, you can specify their paths in the ``.env`` file.
+
+1. Download the [latest release](https://github.com/LumePart/Explo/releases/latest) and ensure it's executable
+2. Make a ``.env`` file in the same directory as the binary and configure it ([refer to sample.env](https://github.com/LumePart/Explo/blob/main/sample.env) for options)
+3. Add a Cron job to run Explo weekly:
+```bash
+crontab -e
+```
+Insert this to the last line to execute Explo every tuesday at 00:15 (ListenBrainz updates its discovery database on Mondays)
+```bash
+15 0 * * 2 cd /path/to/explo && ./explo-linux-amd64
+```
+
+## Configuration
