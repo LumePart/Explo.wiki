@@ -2,21 +2,19 @@ Installation guide and configuration parameters
 
 ## Prerequisites
 
-### Prerequisites
-
 - A self-hosted music system like Emby, Jellyfin, MPD, Plex, or any Subsonic-API compatible system (e.g., Navidrome, Airsonic).
 - A [YouTube Data API](https://developers.google.com/youtube/v3/getting-started) key.
 - [ListenBrainz scrobbling](https://listenbrainz.org/add-data/) set up
 
-### Installation
+## Installation
 
-#### Docker
+### Docker
 
 1. Download [docker-compose.yaml](https://github.com/LumePart/Explo/blob/main/docker-compose.yaml) file to your system and configure volume mappings
 2. Make a ``.env`` file in the directory defined in docker-compose and configure it ([refer to sample.env](https://github.com/LumePart/Explo/blob/main/sample.env) for options)
 3. Launch the container with `docker compose up -d`
 
-#### Binary
+### Binary
 
 Make sure ffmpeg and yt-dlp are installed on the system and accessible via $PATH. Alternatively, you can specify their paths in the ``.env`` file.
 
