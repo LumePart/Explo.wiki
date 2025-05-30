@@ -99,7 +99,7 @@ Explo attempts to download tracks using the first service; if some tracks can't 
 NOTES:
 1. A SLSKD API key can be generated [using the official documentation](https://github.com/slskd/slskd/blob/master/docs/config.md#authentication)
 
-#### Metadata
+### Metadata Configuration
 | Variable | Description | Default |
 | -------- | ----------- | ------- |
 | SINGLE_ARTIST | Merge featured artists into title instead of the artist field | `true` |
