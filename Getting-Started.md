@@ -14,7 +14,7 @@ Installation guide and configuration parameters
 2. Make a ``.env`` file in the directory defined in docker-compose and configure it ([refer to sample.env](https://github.com/LumePart/Explo/blob/main/sample.env) for options)
 3. Launch the container with `docker compose up -d`
 
-### Volume Mappings (Docker)
+#### Volume Mappings
 
 | Host Path                         | Container Path              | Description |
 |----------------------------------|-----------------------------|-------------|
