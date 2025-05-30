@@ -20,7 +20,7 @@ Installation guide and configuration parameters
 |----------------------------------|-----------------------------|-------------|
 | `/path/to/.env`                  | `/opt/explo/.env`           | Environment file with configuration parameters. |
 | `/path/to/musiclibrary/explo`   | `$DOWNLOAD_DIR`             | Directory where Explo stores downloaded music. Must match your music system's library path. It's recommended to create an `explo` subdirectory under your main music library. |
-| *(Optional)* `$PLAYLIST_DIR`     | `$PLAYLIST_DIR`             | *(It is recommended to use the binary for MPD)* Directory where `.m3u` playlists will be written. Uncomment the line and set the same path on both sides if using MPD. |
+| *(Only for MPD)* `$PLAYLIST_DIR`     | `$PLAYLIST_DIR`             | *(Right now, it is recommended to use the binary for MPD)* Directory where `.m3u` playlists will be written. Uncomment the line and set the same path on both sides if using MPD. |
 
 
 ### Binary
