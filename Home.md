@@ -13,4 +13,4 @@ Explo currently supports many music systems, including:
 
 For downloading music, Explo supports:
 * YouTube
-* ...
+* [Slskd](https://github.com/slskd/slskd)
