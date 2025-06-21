@@ -1,16 +1,33 @@
-Welcome to the Explo wiki!
+# 📌 Welcome to Explo
 
-## What is Explo and what does it do?
-Explo is a program for self-hosted music systems that aims to replicate a "Discover Weekly" playlist offered by popular streaming services. To accomplish that, it uses recommendations generated for you by [ListenBrainz](www.listenbrainz.org), queries and downloads the tracks from YouTube and creates a weekly playlist in your selected music system with all the songs.
+**Explo** is a self-hosted utility that connects [ListenBrainz](https://www.listenbrainz.org) recommendations with your music system.
 
-## What systems does Explo support?
-Explo currently supports many music systems, including:
-* Systems that support the Subsonic API (like Navidrome, Airsonic)
-* Emby
-* Jellyfin
-* MPD (Music Player Daemon)
-* Plex
+Each week, ListenBrainz generates new music recommendations based on your listening habits. Explo retrieves those recommendations, downloads the tracks, and creates a playlist for you on your preferred music server.
 
-For downloading music, Explo supports:
-* YouTube
-* [Slskd](https://github.com/slskd/slskd)
+---
+
+## Supported Music Systems
+
+Explo can create playlists on:
+
+- **Jellyfin**
+- **Emby**
+- **Plex**
+- **MPD** (Music Player Daemon)
+- **Subsonic API-compatible** servers (e.g. Navidrome, Airsonic)
+
+---
+
+## Supported Download Sources
+
+- **YouTube** via yt-dlp and the official API
+- **Soulseek** via [slskd](https://github.com/slskd/slskd)
+
+---
+
+## Next Steps
+
+- [Installation Guide](https://github.com/LumePart/Explo/wiki/Installation)
+- [Configuration Reference](https://github.com/LumePart/Explo/wiki/Configuration-Reference)
+- [System Notes](https://github.com/LumePart/Explo/wiki/Music-System-Config)
+- [FAQ / Troubleshooting](https://github.com/LumePart/Explo/wiki/FAQ)
