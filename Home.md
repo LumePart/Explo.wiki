@@ -2,7 +2,7 @@
 
 **Explo** is a self-hosted utility that connects [ListenBrainz](https://www.listenbrainz.org) recommendations with your music system.
 
-Each week, ListenBrainz generates new music recommendations based on your listening habits. Explo retrieves those recommendations, downloads the tracks, and creates a playlist for you on your preferred music server.
+Each week, ListenBrainz generates new music recommendations based on your listening habits. **Explo** retrieves those recommendations, downloads the tracks, and creates a playlist for you on your preferred music server.
 
 ---
 
