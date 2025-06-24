@@ -1,4 +1,4 @@
-# 📌 Welcome to Explo
+# Welcome to Explo
 
 **Explo** is a self-hosted utility that connects [ListenBrainz](https://www.listenbrainz.org) recommendations with your music system.
 
