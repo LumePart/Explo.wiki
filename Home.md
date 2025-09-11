@@ -20,7 +20,7 @@ Explo can create playlists on:
 
 ## Supported Download Sources
 
-- **YouTube** via yt-dlp and the official API
+- **YouTube** via yt-dlp and the official API (or the [unofficial Youtube Music API](https://github.com/sigma67/ytmusicapi))
 - **Soulseek** via [slskd](https://github.com/slskd/slskd)
 
 ---
