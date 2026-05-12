@@ -27,7 +27,8 @@ Explo can create playlists on:
 
 ## Next Steps
 
-- [Getting Started](https://github.com/LumePart/Explo/wiki/2.-Getting-Started)
-- [Configuration Reference](https://github.com/LumePart/Explo/wiki/3.-Configuration-Parameters)
-- [System Notes](https://github.com/LumePart/Explo/wiki/4.-System-Notes)
-- [FAQ / Troubleshooting](https://github.com/LumePart/Explo/wiki/6.-FAQ)
+- [Quick Start](https://github.com/LumePart/Explo/wiki/2.-Quic-Start)
+- [Getting Started](https://github.com/LumePart/Explo/wiki/3.-Getting-Started)
+- [Configuration Reference](https://github.com/LumePart/Explo/wiki/4.-Configuration-Parameters)
+- [System Notes](https://github.com/LumePart/Explo/wiki/6.-System-Notes)
+- [FAQ / Troubleshooting](https://github.com/LumePart/Explo/wiki/8.-FAQ)
