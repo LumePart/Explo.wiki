@@ -6,7 +6,7 @@ Each week, ListenBrainz generates new music recommendations based on your listen
 
 In addition to weekly recommendations, Explo can import custom playlists from Spotify, Apple Music, and ListenBrainz. This allows you to bring playlists from other services into your music library and automatically download any missing tracks.
 
-You can also use [ListenBrainz Radio](https://listenbrainz.org/explore/lb-radio/) to generate additional recommendations and import them directly into your music system.
+You can also use [ListenBrainz Radio](https://listenbrainz.org/explore/lb-radio/) to generate playlists and import them directly into your music system.
 
 ---
 
